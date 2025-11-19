@@ -1,5 +1,5 @@
 {
-  "name": "zubeid-youtube-mcp-server",
+  "name": "@iflow-mcp/youtube-mcp-server",
   "version": "1.0.0",
   "description": "YouTube MCP Server Implementation",
   "type": "module",
